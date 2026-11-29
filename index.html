@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>¿Cuánto se está pagando por un piso como el tuyo en Gràcia o Sagrada Família ahora mismo?</title>
+  <meta name="description" content="Soy Pedro Gallardo, vivo en Gràcia y solo trabajo Gràcia y Eixample. Te preparo el informe de ventas reales de tu calle de los últimos 90 días. Sin compromiso.">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="¿Cuánto se está pagando por un piso como el tuyo en Gràcia o Sagrada Família ahora mismo?">
+  <meta property="og:description" content="Informe de ventas reales de tu calle en Gràcia o Sagrada Família de los últimos 90 días: precio, días de venta y qué buscan los compradores. Sin compromiso.">
+  <meta property="og:url" content="https://pedro-dai.github.io/informe-calle-gracia-eixample/">
+  <meta property="og:site_name" content="Informe de tu calle — Pedro Gallardo">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="¿Cuánto se está pagando por un piso como el tuyo en Gràcia o Sagrada Família ahora mismo?">
+  <meta name="twitter:description" content="Informe de ventas reales de tu calle en Gràcia o Sagrada Família de los últimos 90 días. Sin compromiso.">
+  <link rel="canonical" href="https://pedro-dai.github.io/informe-calle-gracia-eixample/">
+  <meta name="theme-color" content="#F4EFE6">
+  <style>
+    :root {
+      --bg: #F4EFE6;
+      --ink: #1A1714;
+      --muted: #5E574E;
+      --accent: #8F2D1F;
+      --accent-hover: #752418;
+      --line: #E0D7C8;
+      --field: #FFFcf8;
+      --error: #8F2D1F;
+      --ok: #1F5C3A;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.5;
+      min-height: 100vh;
+      min-height: 100dvh;
+    }
+    .bar {
+      height: 4px;
+      background: var(--accent);
+    }
+    main {
+      width: 100%;
+      max-width: 36rem;
+      margin: 0 auto;
+      padding: 2.25rem 1.25rem 3rem;
+    }
+    h1 {
+      font-family: Georgia, "Times New Roman", Times, serif;
+      font-weight: 600;
+      font-size: clamp(1.55rem, 6.4vw, 2.2rem);
+      line-height: 1.22;
+      letter-spacing: -0.02em;
+      margin-bottom: 1.1rem;
+    }
+    .lead {
+      font-size: 1.05rem;
+      color: var(--muted);
+      line-height: 1.55;
+      margin-bottom: 1.85rem;
+    }
+    form { display: grid; gap: 1rem; }
+    label.field {
+      display: grid;
+      gap: 0.35rem;
+      font-size: 0.92rem;
+      font-weight: 600;
+    }
+    input[type="text"],
+    input[type="tel"] {
+      width: 100%;
+      font: inherit;
+      font-weight: 400;
+      font-size: 16px;
+      color: var(--ink);
+      background: var(--field);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 0.85rem 0.9rem;
+      outline: none;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+    input[type="text"]:focus,
+    input[type="tel"]:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(143, 45, 31, 0.15);
+    }
+    .legend {
+      font-size: 0.92rem;
+      font-weight: 600;
+      margin-bottom: 0.55rem;
+    }
+    fieldset {
+      border: 0;
+    }
+    .options {
+      display: grid;
+      gap: 0.45rem;
+    }
+    .option {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      font-weight: 400;
+      font-size: 1rem;
+      background: var(--field);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 0.75rem 0.9rem;
+      cursor: pointer;
+    }
+    .option:has(input:focus-visible) {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(143, 45, 31, 0.15);
+    }
+    .option input {
+      width: 1.1rem;
+      height: 1.1rem;
+      accent-color: var(--accent);
+      flex-shrink: 0;
+    }
+    .legal {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.65rem;
+      font-size: 0.88rem;
+      font-weight: 400;
+      color: var(--muted);
+      line-height: 1.4;
+      margin-top: 0.15rem;
+    }
+    .legal input {
+      width: 1.1rem;
+      height: 1.1rem;
+      margin-top: 0.1rem;
+      accent-color: var(--accent);
+      flex-shrink: 0;
+    }
+    .legal a {
+      color: var(--ink);
+      text-underline-offset: 2px;
+    }
+    button[type="submit"] {
+      width: 100%;
+      margin-top: 0.35rem;
+      appearance: none;
+      border: 0;
+      border-radius: 8px;
+      background: var(--accent);
+      color: #fff;
+      font: inherit;
+      font-weight: 700;
+      font-size: 1.08rem;
+      line-height: 1.3;
+      padding: 1.05rem 1.1rem;
+      cursor: pointer;
+      transition: background 0.15s ease, transform 0.1s ease;
+    }
+    button[type="submit"]:hover { background: var(--accent-hover); }
+    button[type="submit"]:active { transform: translateY(1px); }
+    button[type="submit"]:disabled {
+      opacity: 0.7;
+      cursor: wait;
+    }
+    .note {
+      margin-top: 0.85rem;
+      font-size: 0.82rem;
+      color: var(--muted);
+      line-height: 1.45;
+    }
+    .status {
+      display: none;
+      margin-top: 0.75rem;
+      font-size: 0.92rem;
+      color: var(--error);
+    }
+    .status.is-visible { display: block; }
+    .thanks {
+      display: none;
+      padding: 1.4rem 1.15rem;
+      background: var(--field);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+    }
+    .thanks.is-visible { display: block; }
+    .thanks p {
+      font-size: 1.2rem;
+      font-weight: 650;
+      color: var(--ok);
+      line-height: 1.4;
+    }
+    .honey {
+      position: absolute;
+      left: -10000px;
+      top: auto;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+    }
+    footer {
+      max-width: 36rem;
+      margin: 0 auto;
+      padding: 0 1.25rem 2.25rem;
+      text-align: center;
+    }
+    footer a {
+      color: var(--muted);
+      font-size: 0.8rem;
+      text-underline-offset: 2px;
+    }
+    @media (min-width: 640px) {
+      main { padding-top: 3.25rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="bar" aria-hidden="true"></div>
+  <main>
+    <h1>¿Cuánto se está pagando por un piso como el tuyo en Gràcia o Sagrada Família ahora mismo?</h1>
+    <p class="lead">Soy Pedro Gallardo, vivo en Gràcia y solo trabajo Gràcia y Eixample. Te preparo el informe de ventas reales de tu calle de los últimos 90 días: a qué precio se ha vendido, en cuántos días y qué están buscando los compradores ahora. Sin compromiso.</p>
+
+    <form id="lead-form" action="https://formsubmit.co/ajax/pedrogallardocorts@gmail.com" method="POST" novalidate>
+      <input type="text" name="_honey" class="honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="hidden" name="_subject" value="Nuevo lead landing Gràcia-Eixample">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_captcha" value="false">
+
+      <label class="field">Nombre
+        <input type="text" name="nombre" autocomplete="name" required>
+      </label>
+
+      <label class="field">Teléfono / WhatsApp
+        <input type="tel" name="telefono" autocomplete="tel" inputmode="tel" required>
+      </label>
+
+      <label class="field">Calle y número / Barrio
+        <input type="text" name="calle" autocomplete="street-address" required>
+      </label>
+
+      <fieldset>
+        <legend class="legend">¿En qué zona está tu piso?</legend>
+        <div class="options">
+          <label class="option"><input type="radio" name="zona" value="Gràcia" required> Gràcia</label>
+          <label class="option"><input type="radio" name="zona" value="Sagrada Família / Eixample"> Sagrada Família / Eixample</label>
+          <label class="option"><input type="radio" name="zona" value="Otra"> Otra</label>
+        </div>
+      </fieldset>
+
+      <label class="legal">
+        <input type="checkbox" name="privacidad" value="Acepto" required>
+        <span>He leído y acepto la <a href="privacidad.html">política de privacidad</a></span>
+      </label>
+
+      <button type="submit" id="submit-btn">Quiero mi informe de mi calle</button>
+      <p class="note">Te lo envío por WhatsApp en 24h + te llamo para explicártelo en 2 minutos. No te voy a dar un precio automático de internet.</p>
+      <p class="status" id="form-error" role="alert"></p>
+    </form>
+
+    <div class="thanks" id="thanks" role="status">
+      <p>¡Hecho! Te escribo por WhatsApp en breve.</p>
+    </div>
+  </main>
+
+  <footer>
+    <a href="privacidad.html">Política de privacidad</a>
+  </footer>
+
+  <script>
+    /* Meta Pixel: sustituye PIXEL_ID_PENDIENTE por tu ID real para activarlo.
+       Mientras sea el placeholder, no se carga ningún script de Meta. */
+    var PIXEL_ID = "PIXEL_ID_PENDIENTE";
+    function pixelActivo() {
+      return PIXEL_ID && PIXEL_ID !== "PIXEL_ID_PENDIENTE";
+    }
+    if (pixelActivo()) {
+      !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+      n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+      n.push=n;n.loaded=!0;n.version="2.0";n.queue=[];t=b.createElement(e);t.async=!0;
+      t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+      document,"script","https://connect.facebook.net/en_US/fbevents.js");
+      fbq("init", PIXEL_ID);
+      fbq("track", "PageView");
+    }
+
+    (function () {
+      var form = document.getElementById("lead-form");
+      var btn = document.getElementById("submit-btn");
+      var err = document.getElementById("form-error");
+      var thanks = document.getElementById("thanks");
+
+      function showError(msg) {
+        err.textContent = msg;
+        err.classList.add("is-visible");
+      }
+
+      form.addEventListener("submit", function (e) {
+        e.preventDefault();
+        err.classList.remove("is-visible");
+        err.textContent = "";
+
+        if (!form.checkValidity()) {
+          form.reportValidity();
+          return;
+        }
+
+        var data = {
+          nombre: form.nombre.value.trim(),
+          telefono: form.telefono.value.trim(),
+          calle: form.calle.value.trim(),
+          zona: (form.querySelector('input[name="zona"]:checked') || {}).value || "",
+          privacidad: form.privacidad.checked ? "Acepto" : "",
+          _subject: "Nuevo lead landing Gràcia-Eixample",
+          _template: "table",
+          _captcha: "false",
+          _honey: form._honey.value
+        };
+
+        btn.disabled = true;
+        btn.textContent = "Enviando…";
+
+        fetch("https://formsubmit.co/ajax/pedrogallardocorts@gmail.com", {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            "Accept": "application/json"
+          },
+          body: JSON.stringify(data)
+        })
+          .then(function (res) { return res.json().then(function (body) { return { ok: res.ok, body: body }; }); })
+          .then(function (result) {
+            if (!result.ok || (result.body && result.body.success === "false")) {
+              throw new Error((result.body && result.body.message) || "Error al enviar");
+            }
+            form.style.display = "none";
+            thanks.classList.add("is-visible");
+            if (pixelActivo() && typeof fbq === "function") {
+              fbq("track", "Lead");
+            }
+          })
+          .catch(function () {
+            showError("No se ha podido enviar. Revisa tus datos o inténtalo de nuevo en un momento.");
+            btn.disabled = false;
+            btn.textContent = "Quiero mi informe de mi calle";
+          });
+      });
+    })();
+  </script>
+</body>
+</html>
