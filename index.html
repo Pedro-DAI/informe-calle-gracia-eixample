@@ -16,6 +16,23 @@
   <meta name="twitter:description" content="Informe de ventas reales de tu calle en Gràcia o Sagrada Família de los últimos 90 días. Sin compromiso.">
   <link rel="canonical" href="https://pedro-dai.github.io/informe-calle-gracia-eixample/">
   <meta name="theme-color" content="#F4EFE6">
+  <!-- Meta Pixel Code -->
+  <script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '1720354782764814');
+  fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+  src="https://www.facebook.com/tr?id=1720354782764814&ev=PageView&noscript=1"
+  /></noscript>
+  <!-- End Meta Pixel Code -->
   <style>
     :root {
       --bg: #F4EFE6;
@@ -269,22 +286,6 @@
   </footer>
 
   <script>
-    /* Meta Pixel: sustituye PIXEL_ID_PENDIENTE por tu ID real para activarlo.
-       Mientras sea el placeholder, no se carga ningún script de Meta. */
-    var PIXEL_ID = "PIXEL_ID_PENDIENTE";
-    function pixelActivo() {
-      return PIXEL_ID && PIXEL_ID !== "PIXEL_ID_PENDIENTE";
-    }
-    if (pixelActivo()) {
-      !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-      n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
-      n.push=n;n.loaded=!0;n.version="2.0";n.queue=[];t=b.createElement(e);t.async=!0;
-      t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
-      document,"script","https://connect.facebook.net/en_US/fbevents.js");
-      fbq("init", PIXEL_ID);
-      fbq("track", "PageView");
-    }
-
     (function () {
       var form = document.getElementById("lead-form");
       var btn = document.getElementById("submit-btn");
@@ -336,7 +337,7 @@
             }
             form.style.display = "none";
             thanks.classList.add("is-visible");
-            if (pixelActivo() && typeof fbq === "function") {
+            if (typeof fbq === "function") {
               fbq("track", "Lead");
             }
           })
