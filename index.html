@@ -266,6 +266,33 @@
         </div>
       </fieldset>
 
+      <fieldset>
+        <legend class="legend">¿Cuándo quieres vender?</legend>
+        <div class="options">
+          <label class="option"><input type="radio" name="Cuando_vender" value="Cuanto antes" required> Cuanto antes</label>
+          <label class="option"><input type="radio" name="Cuando_vender" value="En unos 3 meses"> En unos 3 meses</label>
+          <label class="option"><input type="radio" name="Cuando_vender" value="Más adelante"> Más adelante</label>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend class="legend">¿Eres el propietario?</legend>
+        <div class="options">
+          <label class="option"><input type="radio" name="Propietario" value="Sí" required> Sí</label>
+          <label class="option"><input type="radio" name="Propietario" value="Soy heredero o copropietario"> Soy heredero o copropietario</label>
+          <label class="option"><input type="radio" name="Propietario" value="No"> No</label>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend class="legend">¿Tienes el piso con alguna agencia?</legend>
+        <div class="options">
+          <label class="option"><input type="radio" name="Agencia" value="No" required> No</label>
+          <label class="option"><input type="radio" name="Agencia" value="Sí"> Sí</label>
+          <label class="option"><input type="radio" name="Agencia" value="No lo sé"> No lo sé</label>
+        </div>
+      </fieldset>
+
       <label class="legal">
         <input type="checkbox" name="privacidad" value="Acepto" required>
         <span>He leído y acepto la <a href="privacidad.html">política de privacidad</a></span>
@@ -312,6 +339,9 @@
           telefono: form.telefono.value.trim(),
           calle: form.calle.value.trim(),
           zona: (form.querySelector('input[name="zona"]:checked') || {}).value || "",
+          Cuando_vender: (form.querySelector('input[name="Cuando_vender"]:checked') || {}).value || "",
+          Propietario: (form.querySelector('input[name="Propietario"]:checked') || {}).value || "",
+          Agencia: (form.querySelector('input[name="Agencia"]:checked') || {}).value || "",
           privacidad: form.privacidad.checked ? "Acepto" : "",
           _subject: "Nuevo lead landing Gràcia-Eixample",
           _template: "table",
